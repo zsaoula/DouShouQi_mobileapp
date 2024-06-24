@@ -28,6 +28,7 @@
 		5BF1FFBF2C0605A90067C00D /* AvatarComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */; };
 		5BF1FFC12C06113B0067C00D /* HistoryComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */; };
 		CE1CAD222C29285900E97304 /* GamesScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1CAD212C29285900E97304 /* GamesScene.swift */; };
+		CEE58F712C2A05860057898E /* AR.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE58F702C2A05860057898E /* AR.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -72,6 +73,7 @@
 		5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarComponent.swift; sourceTree = "<group>"; };
 		5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryComponent.swift; sourceTree = "<group>"; };
 		CE1CAD212C29285900E97304 /* GamesScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesScene.swift; sourceTree = "<group>"; };
+		CEE58F702C2A05860057898E /* AR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AR.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -152,6 +154,7 @@
 		5BF1983B2C00B2010022833B /* DouShouQiUI */ = {
 			isa = PBXGroup;
 			children = (
+				CEE58F6F2C2A055D0057898E /* AR */,
 				5B1E76572C2964A40016F9B0 /* VM */,
 				5BC628A32C18A21400170425 /* Extension */,
 				5BCBC4802C09A27C00832EC9 /* Scene */,
@@ -224,6 +227,14 @@
 				5BF1FFBA2C0603950067C00D /* DSQ.xcframework */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CEE58F6F2C2A055D0057898E /* AR */ = {
+			isa = PBXGroup;
+			children = (
+				CEE58F702C2A05860057898E /* AR.swift */,
+			);
+			path = AR;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -363,6 +374,7 @@
 				5BF1FFC12C06113B0067C00D /* HistoryComponent.swift in Sources */,
 				5BCBC4862C09A2E100832EC9 /* GameScene.swift in Sources */,
 				5BF1FFBF2C0605A90067C00D /* AvatarComponent.swift in Sources */,
+				CEE58F712C2A05860057898E /* AR.swift in Sources */,
 				5BCBC4882C09B19400832EC9 /* PieceMipple.swift in Sources */,
 				CE1CAD222C29285900E97304 /* GamesScene.swift in Sources */,
 				5BF1986F2C00BC940022833B /* HistoryView.swift in Sources */,
