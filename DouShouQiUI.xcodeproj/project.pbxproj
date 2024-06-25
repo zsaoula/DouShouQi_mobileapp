@@ -27,7 +27,6 @@
 		5BF1FFBF2C0605A90067C00D /* AvatarComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */; };
 		5BF1FFC12C06113B0067C00D /* HistoryComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */; };
 		CE1CAD222C29285900E97304 /* GamesScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1CAD212C29285900E97304 /* GamesScene.swift */; };
-		CE4763562C2B671700BA3103 /* DSQ.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE4763552C2B671600BA3103 /* DSQ.xcframework */; };
 		CEE58F712C2A05860057898E /* AR.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE58F702C2A05860057898E /* AR.swift */; };
 /* End PBXBuildFile section */
 
@@ -69,11 +68,10 @@
 		5BF1986C2C00B8DD0022833B /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
 		5BF1986E2C00BC940022833B /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
 		5BF1FFB72C05FFAA0067C00D /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
-		5BF1FFBA2C0603950067C00D /* DSQ.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = DSQ.xcframework; path = ../SwiftUI_ARKit_2024/XCFramework/DSQ.xcframework; sourceTree = "<group>"; };
 		5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarComponent.swift; sourceTree = "<group>"; };
 		5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryComponent.swift; sourceTree = "<group>"; };
 		CE1CAD212C29285900E97304 /* GamesScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesScene.swift; sourceTree = "<group>"; };
-		CE4763552C2B671600BA3103 /* DSQ.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = DSQ.xcframework; sourceTree = "<group>"; };
+		CE4763552C2B671600BA3103 /* DSQ.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = DSQ.xcframework; sourceTree = SOURCE_ROOT; };
 		CEE58F702C2A05860057898E /* AR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AR.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -82,7 +80,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CE4763562C2B671700BA3103 /* DSQ.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -226,7 +223,6 @@
 			isa = PBXGroup;
 			children = (
 				CE4763552C2B671600BA3103 /* DSQ.xcframework */,
-				5BF1FFBA2C0603950067C00D /* DSQ.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
