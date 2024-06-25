@@ -27,7 +27,7 @@
 		5BF1FFBF2C0605A90067C00D /* AvatarComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */; };
 		5BF1FFC12C06113B0067C00D /* HistoryComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */; };
 		CE1CAD222C29285900E97304 /* GamesScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1CAD212C29285900E97304 /* GamesScene.swift */; };
-		CE2D94372C2B6BE900B1903A /* DSQ.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE4763552C2B671600BA3103 /* DSQ.xcframework */; };
+		CE2D943B2C2B6DD500B1903A /* DSQ.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE4763552C2B671600BA3103 /* DSQ.xcframework */; };
 		CEE58F712C2A05860057898E /* AR.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE58F702C2A05860057898E /* AR.swift */; };
 /* End PBXBuildFile section */
 
@@ -72,6 +72,7 @@
 		5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarComponent.swift; sourceTree = "<group>"; };
 		5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryComponent.swift; sourceTree = "<group>"; };
 		CE1CAD212C29285900E97304 /* GamesScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesScene.swift; sourceTree = "<group>"; };
+		CE2D943A2C2B6DBC00B1903A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		CE4763552C2B671600BA3103 /* DSQ.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = DSQ.xcframework; sourceTree = SOURCE_ROOT; };
 		CEE58F702C2A05860057898E /* AR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AR.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -81,7 +82,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CE2D94372C2B6BE900B1903A /* DSQ.xcframework in Frameworks */,
+				CE2D943B2C2B6DD500B1903A /* DSQ.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -154,6 +155,7 @@
 		5BF1983B2C00B2010022833B /* DouShouQiUI */ = {
 			isa = PBXGroup;
 			children = (
+				CE2D943A2C2B6DBC00B1903A /* Info.plist */,
 				CEE58F6F2C2A055D0057898E /* AR */,
 				5B1E76572C2964A40016F9B0 /* VM */,
 				5BC628A32C18A21400170425 /* Extension */,
@@ -544,6 +546,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"DouShouQiUI/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DouShouQiUI/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -572,6 +575,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"DouShouQiUI/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DouShouQiUI/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
