@@ -27,6 +27,7 @@
 		5BF1FFBF2C0605A90067C00D /* AvatarComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFBE2C0605A90067C00D /* AvatarComponent.swift */; };
 		5BF1FFC12C06113B0067C00D /* HistoryComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF1FFC02C06113B0067C00D /* HistoryComponent.swift */; };
 		CE1CAD222C29285900E97304 /* GamesScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1CAD212C29285900E97304 /* GamesScene.swift */; };
+		CE2D94372C2B6BE900B1903A /* DSQ.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = CE4763552C2B671600BA3103 /* DSQ.xcframework */; };
 		CEE58F712C2A05860057898E /* AR.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE58F702C2A05860057898E /* AR.swift */; };
 /* End PBXBuildFile section */
 
@@ -80,6 +81,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CE2D94372C2B6BE900B1903A /* DSQ.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
